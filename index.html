@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The weather Today</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="tailwind.css">
+</head>
+<body class="m-0 overflow-hidden">
+    <div id="wrapper" class="container w-screen flex flex-col h-screen items-center justify-center text-center">
+        <h1 class="text-blue w-full text-center">Weather Center</h1>
+        <div id="input" class="bg-white">
+            <input type="text" class="w-1/2 rounded-md border-white p-2 mt-1 focus: outline-none" id="input">
+            <button class="btn focus: outline-none" id="check">Check Weather</button>
+        </div>
+        <div id="forcastArea">
+            <div id="card" class="container m-4 bg-white rounded">
+                <!-- <h2 id="location" class="mb-4">Lagos</h2>
+                <div id="forcast">
+                    <div id="currentDay" class="flex flex-col border-t-2">
+                        <p id="day">Date: 26/12/2025</p>
+                        <p id="time">Time: 12:00</p>
+                        <p id="temp">Average Temperature: 20C</p>
+                        <p id="aparentTemp">Apparent Temperature: 20C</p>
+                        <p id="humidity">Humidity: 20C</p>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+        
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
